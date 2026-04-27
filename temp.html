@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>🌡️ Temperature Converter | Celsius · Fahrenheit · Kelvin</title>
+    <link rel="stylesheet" href="temp.css">
+</head>
+<body>
+    <div class="container">
+        <div class="converter-card">
+            <div class="header">
+                <div class="icon">🌡️</div>
+                <h1>Temperature Converter</h1>
+                <p class="subtitle">Convert between Celsius, Fahrenheit & Kelvin</p>
+            </div>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="celsius">
+                        <span class="unit-icon">❄️</span> Celsius (°C)
+                    </label>
+                    <input type="number" id="celsius" placeholder="Enter temperature" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="fahrenheit">
+                        <span class="unit-icon">🔥</span> Fahrenheit (°F)
+                    </label>
+                    <input type="number" id="fahrenheit" placeholder="Enter temperature" step="any">
+                </div>
+
+                <div class="input-group">
+                    <label for="kelvin">
+                        <span class="unit-icon">⚛️</span> Kelvin (K)
+                    </label>
+                    <input type="number" id="kelvin" placeholder="Enter temperature" step="any">
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-clear" id="clearBtn">
+                    <span>🗑️</span> Clear All
+                </button>
+                <button class="btn btn-swap" id="swapBtn">
+                    <span>🔄</span> Swap Scales
+                </button>
+            </div>
+
+            <div class="info-panel">
+                <div class="formula-card">
+                    <h3>📐 Conversion Formulas</h3>
+                    <div class="formulas">
+                        <div class="formula-item">
+                            <span class="formula-name">°C → °F:</span>
+                            <span class="formula-expr">°F = (°C × 9/5) + 32</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula-name">°F → °C:</span>
+                            <span class="formula-expr">°C = (°F - 32) × 5/9</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula-name">°C → K:</span>
+                            <span class="formula-expr">K = °C + 273.15</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula-name">K → °C:</span>
+                            <span class="formula-expr">°C = K - 273.15</span>
+                        </div>
+                        <div class="formula-item">
+                            <span class="formula-name">°F → K:</span>
+                            <span class="formula-expr">K = (°F - 32) × 5/9 + 273.15</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reference-card">
+                    <h3>📌 Key Reference Points</h3>
+                    <ul class="reference-list">
+                        <li><span class="temp-value">0°C</span> = <span class="temp-value">32°F</span> = <span class="temp-value">273.15K</span> <span class="desc">(Water Freezes)</span></li>
+                        <li><span class="temp-value">100°C</span> = <span class="temp-value">212°F</span> = <span class="temp-value">373.15K</span> <span class="desc">(Water Boils)</span></li>
+                        <li><span class="temp-value">37°C</span> = <span class="temp-value">98.6°F</span> = <span class="temp-value">310.15K</span> <span class="desc">(Body Temperature)</span></li>
+                        <li><span class="temp-value">-40°C</span> = <span class="temp-value">-40°F</span> <span class="desc">(Equality Point)</span></li>
+                        <li><span class="temp-value">0K</span> = <span class="temp-value">-273.15°C</span> <span class="desc">(Absolute Zero)</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <p>⚡ Automatically converts as you type | Supports decimals & negatives</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="temp.js"></script>
+</body>
+</html>
